@@ -93,11 +93,11 @@ It will provide a local URL (e.g., `http://localhost:5173/`). Open this in your 
 
 ## Step 5: Test the API with Postman
 
-I have included an export file named `Eventora_Postman_Collection.json` in the root of the project. This contains every API route pre-configured.
+I have included an export file named `Eventora.postman_collection.json` in the `docs/postman/` directory. This contains every API route pre-configured.
 
 1. Open [Postman](https://www.postman.com/downloads/).
 2. Click **Import** (top left).
-3. Drag and drop the `Eventora_Postman_Collection.json` file into the window.
+3. Drag and drop the `docs/postman/Eventora.postman_collection.json` file into the window.
 4. The collection will act as an end-to-end script utilizing environment variables:
    - Run the **Register User** request, then trigger **Verify Account OTP**, to activate your first admin/user account.
    - Run the **Login** request. (This will automatically save your auth token into Postman).

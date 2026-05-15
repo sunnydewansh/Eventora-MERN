@@ -18,6 +18,19 @@ Eventora is a full-stack MERN application that allows users to seamlessly browse
 - **Admin Analytics Dashboard**: Track live data such as Pending Requests, Total Revenue, and Total Confirmed Paid Clients directly from the admin panel.
 - **Email Notifications**: Automated email delivery upon successful booking confirmation using Nodemailer.
 - **Sleek UI/UX**: Built entirely with React, Tailwind CSS, and polished with micro-interactions.
+- **Developer Friendly**: Includes comprehensive Postman collections and setup guides.
+
+---
+
+## 📊 System Diagrams
+
+### Data Flow Diagram (DFD)
+![Data Flow Diagram](assets/dfd.png)
+
+### Flow Chart
+![Flow Chart](assets/fc.png)
+
+---
 
 ---
 
